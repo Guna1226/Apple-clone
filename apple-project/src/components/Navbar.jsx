@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Moon, Sun, Search, ChevronDown } from "lucide-react";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faApple } from '@fortawesome/free-brands-svg-icons';
+import { FaApple } from 'react-icons/fa'; 
 
 const menu = [
   "Store",
@@ -38,10 +37,12 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-        {/* Apple Logo */}
-        <div className="text-xl font-bold text-gray-800 dark:text-white">
-          <FontAwesomeIcon icon={faApple} className="text-xl text-gray-800 dark:text-white" />
-        </div>
+       {/* Apple Logo */}
+<div className="text-2xl text-black dark:text-white">
+  <FaApple className="text-2xl" />
+  
+</div>
+
 
         {/* Menu */}
         <nav className="hidden md:flex items-center space-x-6 text-sm text-gray-700 dark:text-gray-200">

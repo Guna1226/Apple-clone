@@ -1,39 +1,48 @@
-// src/components/HeroMacbook.jsx
-export default function HeroMacbook() {
-  return (
-    <section
-      className="relative w-full bg-cover bg-center text-white text-center py-28 px-4 md:px-8"
-      style={{
-        backgroundImage:
-          "url('https://www.apple.com/v/macbook-air-m2/b/images/meta/macbook-air-m2__b5f1z56vclm6_og.png')",
-      }}
-      aria-label="MacBook Air Hero Section"
-    >
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/50 to-transparent z-0" />
+// src/components/AppleBTS2025.jsx
+import React from 'react';
+import macbookImage from '../assets/images/macbook_air_skyblue.png'; // make sure this image is in the correct path
 
-      {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto">
-        <h1 className="text-4xl md:text-6xl font-semibold tracking-tight mb-4">
-          MacBook Air 15”
-        </h1>
-        <p className="text-lg md:text-2xl text-gray-200 mb-8">
-          Impressively big. Impossibly thin.
+export default function AppleBTS2025() {
+  return (
+    <section className="w-full bg-gradient-to-b from-[#eaf6ff] to-white py-20 px-4 text-center">
+      <div className="max-w-4xl mx-auto">
+        {/* Title */}
+        <h1 className="text-5xl font-semibold text-gray-900">MacBook Air</h1>
+        <p className="text-xl mt-2 text-gray-700">
+          Sky blue colour.<br />
+          Sky high performance with M4.
         </p>
 
-        <div className="flex justify-center flex-wrap gap-6 text-lg font-medium">
+        {/* Buttons */}
+        <div className="flex justify-center gap-4 mt-6">
           <a
             href="#"
-            className="bg-white text-black px-6 py-2 rounded-full transition duration-200 hover:bg-gray-200"
+            className="bg-blue-600 text-white font-semibold py-2 px-6 rounded-full hover:bg-blue-700 transition"
           >
             Learn more
           </a>
           <a
             href="#"
-            className="bg-blue-600 text-white px-6 py-2 rounded-full transition duration-200 hover:bg-blue-700"
+            className="border border-blue-600 text-blue-600 font-semibold py-2 px-6 rounded-full hover:bg-blue-50 transition"
           >
             Buy
           </a>
+        </div>
+
+        {/* Tagline */}
+        <p className="mt-6 text-lg">
+          <span className="text-blue-600 font-medium">Built for </span>
+          <span className="text-pink-600 font-medium">Apple Intelligence</span>
+          <span className="text-orange-500">.</span>
+        </p>
+
+        {/* Image */}
+        <div className="mt-10">
+          <img
+            src={macbookImage}
+            alt="MacBook Air Sky Blue"
+            className="mx-auto max-w-full h-auto"
+          />
         </div>
       </div>
     </section>
